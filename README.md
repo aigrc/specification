@@ -1,0 +1,2 @@
+# specification
+AI-GRC spec 
